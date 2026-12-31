@@ -21,6 +21,29 @@ a{
     display: block;
 }
 
+.c-title{
+    margin: 0 auto 40px;
+    color: #A7845A;
+    font-size: 3rem;
+    text-align: center;
+    font-family: "EB Garamond", serif;
+
+    span{
+      // 両端の線
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px; // 文字と線の間隔
+      &::before,
+      &::after {
+        content: "";
+        height: 1px;      // 線の太さ
+        width:15px;
+        background: #A7845A; // 線の色
+    }
+    }
+}
+
 // デバイスでのオンオフ
 .pc-on{
   display: block;
