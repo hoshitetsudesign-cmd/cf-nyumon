@@ -71,16 +71,10 @@ img {
   width: auto;
 }
 
-/*
- variable
-*/
-p {
-  color: orange;
-}
-
 html {
   color: #fff;
   font-family: "Hiragino Maru Gothic ProN";
+  font-size: 10px;
 }
 
 img {
@@ -132,7 +126,55 @@ a {
     display: block;
   }
 }
-.green {
-  color: green;
+.l-header {
+  background-color: #000000;
+  height: 80px;
+  width: 100%;
+}
+.l-header__inner {
+  max-width: 1200px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.l-header__logo {
+  color: #A7845A;
+  font-size: 3rem;
+}
+.l-header__nav {
+  display: block;
+}
+.l-header__menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.l-header__list a {
+  color: white;
+  font-size: 2rem;
+}
+.l-header__list a:hover {
+  color: #A7845A;
+}
+.l-header__list:not(:last-child) {
+  margin-right: 20px;
+}
+
+@media screen and (max-width: 768px) {
+  .l-header__nav {
+    display: none;
+  }
+}
+.l-footer {
+  background-color: #000000;
+}
+.l-footer__copy {
+  padding: 3dvh;
+  color: white;
+  font-size: 2rem;
+  text-align: center;
 }
 /*# sourceMappingURL=style.css.map */

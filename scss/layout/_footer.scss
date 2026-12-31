@@ -1,0 +1,22 @@
+
+// footerテンプレート１
+.l-footer {
+    background-color: #000000;
+
+    // copyright
+    &__copy {
+        padding: 3dvh;
+        color: white;
+        font-size: 2rem;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .l-footer {
+    
+        // copyright
+        &__copy {
+        }
+    }
+}

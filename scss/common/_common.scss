@@ -1,12 +1,9 @@
-@use "variable" as var;
 
-p{
-  color: var.$orange;
-}
 
 html{
     color: #fff;
     font-family: "Hiragino Maru Gothic ProN";
+    font-size: 10px;
 }
 
 img{
